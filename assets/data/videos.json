@@ -1,12 +1,20 @@
 {
-  "updatedAt": "2026-12-06T20:31:04.665Z",
+  "updatedAt": "2026-12-06T21:42:06.030Z",
   "videos": [
+    {
+      "id": "4AVaUWCI994",
+      "member": "coasty",
+      "title": "Erster Stream auf YouTube  | 🔴 Coasty LIVE",
+      "publishedAt": "2026-12-06T21:16:28+00:00",
+      "views": 0,
+      "isShort": false
+    },
     {
       "id": "wgzsYeth7TE",
       "member": "coasty",
       "title": "Voltron Nevera - Selfie Onride ⚡| ❄️ Europa-Park HalloWinter 2025",
       "publishedAt": "2026-11-30T17:00:09+00:00",
-      "views": 145,
+      "views": 146,
       "isShort": false
     },
     {
@@ -120,14 +128,6 @@
       "publishedAt": "2026-10-05T16:00:06+00:00",
       "views": 151,
       "isShort": false
-    },
-    {
-      "id": "mEz8Nl-GA0A",
-      "member": "coasty",
-      "title": "Der GIGANT im Walibi Holland #shorts #walibiholland #goliath #intamin  #themepark",
-      "publishedAt": "2026-10-05T10:00:34+00:00",
-      "views": 1347,
-      "isShort": true
     },
     {
       "id": "28P_94Qeph0",
