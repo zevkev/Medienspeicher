@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-07T08:10:40.198Z",
+  "updatedAt": "2026-12-07T14:02:19.046Z",
   "videos": [
+    {
+      "id": "IFTy9zXtgY8",
+      "member": "coasty",
+      "title": "Der BESTE FAMILYCOASTER Europas NACHTS #shorts #rollercoaster #onride  #walibibelgium #gerstlauer",
+      "publishedAt": "2026-12-07T11:00:23+00:00",
+      "views": 98,
+      "isShort": true
+    },
     {
       "id": "4AVaUWCI994",
       "member": "coasty",
@@ -30,7 +38,7 @@
       "member": "coasty",
       "title": "Die BESTEN Achterbahnen für alle in EUROPA | Top 5 Familycoaster Ranking",
       "publishedAt": "2026-11-23T17:00:02+00:00",
-      "views": 122,
+      "views": 123,
       "isShort": false
     },
     {
@@ -94,7 +102,7 @@
       "member": "coasty",
       "title": "Stress & Störungen bei OHM-THE SIM🎢| CoasterControls 🎮",
       "publishedAt": "2026-10-19T16:00:03+00:00",
-      "views": 134,
+      "views": 137,
       "isShort": false
     },
     {
@@ -120,14 +128,6 @@
       "publishedAt": "2026-10-12T10:00:25+00:00",
       "views": 366,
       "isShort": true
-    },
-    {
-      "id": "ksGdph5GONY",
-      "member": "coasty",
-      "title": "Aber jetzt mit KARACHO!🎢| CoasterControls 🎮",
-      "publishedAt": "2026-10-05T16:00:06+00:00",
-      "views": 151,
-      "isShort": false
     },
     {
       "id": "28P_94Qeph0",
@@ -230,7 +230,7 @@
       "member": "zevkev",
       "title": "Movie Parks neue Attraktion ist eine Enttäuschung...",
       "publishedAt": "2026-05-24T11:00:18+00:00",
-      "views": 2923,
+      "views": 2924,
       "isShort": false
     },
     {
@@ -262,7 +262,7 @@
       "member": "zevkev",
       "title": "Star Trek Operation Enterprise – Ein Deep Dive",
       "publishedAt": "2026-04-05T10:01:19+00:00",
-      "views": 1842,
+      "views": 1843,
       "isShort": true
     },
     {
