@@ -1,12 +1,20 @@
 {
-  "updatedAt": "2026-12-08T03:43:22.700Z",
+  "updatedAt": "2026-12-08T15:18:47.415Z",
   "videos": [
+    {
+      "id": "MSG57AyDL-w",
+      "member": "coasty",
+      "title": "Teststream 2 | Coasty LIVE",
+      "publishedAt": "2026-12-08T15:13:55+00:00",
+      "views": 0,
+      "isShort": false
+    },
     {
       "id": "gyad6T1aXdc",
       "member": "coasty",
       "title": "😱 KEINE WARTEZEIT bei START von Walibi Winter | ❄️Walibi Belgium Winter 2026",
       "publishedAt": "2026-12-07T17:00:32+00:00",
-      "views": 39,
+      "views": 53,
       "isShort": false
     },
     {
@@ -14,7 +22,7 @@
       "member": "coasty",
       "title": "Der BESTE FAMILYCOASTER Europas NACHTS #shorts #rollercoaster #onride  #walibibelgium #gerstlauer",
       "publishedAt": "2026-12-07T11:00:23+00:00",
-      "views": 337,
+      "views": 389,
       "isShort": true
     },
     {
@@ -30,7 +38,7 @@
       "member": "coasty",
       "title": "Voltron Nevera - Selfie Onride ⚡| ❄️ Europa-Park HalloWinter 2025",
       "publishedAt": "2026-11-30T17:00:09+00:00",
-      "views": 150,
+      "views": 153,
       "isShort": false
     },
     {
@@ -46,7 +54,7 @@
       "member": "coasty",
       "title": "Die BESTEN Achterbahnen für alle in EUROPA | Top 5 Familycoaster Ranking",
       "publishedAt": "2026-11-23T17:00:02+00:00",
-      "views": 126,
+      "views": 129,
       "isShort": false
     },
     {
@@ -114,14 +122,6 @@
       "isShort": false
     },
     {
-      "id": "bXw0gfbhxxc",
-      "member": "coasty",
-      "title": "Rookburghs neues Hotelzimmer #freizeitpark #phantasialand #hotel #twitch #funny",
-      "publishedAt": "2026-10-19T10:00:09+00:00",
-      "views": 1104,
-      "isShort": true
-    },
-    {
       "id": "OqgRqpiNrmQ",
       "member": "jamon",
       "title": "Ein Tag in der Disney Adventure World 2026 | Vlog",
@@ -182,7 +182,7 @@
       "member": "zevkev",
       "title": "Ist die GAMESCOM noch gut?",
       "publishedAt": "2026-08-30T11:00:05+00:00",
-      "views": 709,
+      "views": 710,
       "isShort": false
     },
     {
@@ -230,7 +230,7 @@
       "member": "zevkev",
       "title": "Movie Parks neue Attraktion ist eine Enttäuschung...",
       "publishedAt": "2026-05-24T11:00:18+00:00",
-      "views": 2924,
+      "views": 2926,
       "isShort": false
     },
     {
@@ -254,7 +254,7 @@
       "member": "zevkev",
       "title": "Meine Kamera ist Kaputt... @DJI",
       "publishedAt": "2026-04-17T12:30:00+00:00",
-      "views": 2668,
+      "views": 2669,
       "isShort": true
     },
     {
@@ -310,7 +310,7 @@
       "member": "jamon",
       "title": "1 LIKE = 10 METER LÄNGER?!",
       "publishedAt": "2026-04-01T07:30:23+00:00",
-      "views": 10432,
+      "views": 10434,
       "isShort": true
     },
     {
