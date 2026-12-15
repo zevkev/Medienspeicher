@@ -1,12 +1,20 @@
 {
-  "updatedAt": "2026-12-14T14:45:46.402Z",
+  "updatedAt": "2026-12-15T11:54:57.444Z",
   "videos": [
+    {
+      "id": "ZFcqJQdHqtk",
+      "member": "coasty",
+      "title": "Macht uns diese Fahrt GLÜCKLICH?🎢| CoasterControls 🎮",
+      "publishedAt": "2026-12-14T17:00:16+00:00",
+      "views": 114,
+      "isShort": false
+    },
     {
       "id": "gyad6T1aXdc",
       "member": "coasty",
       "title": "😱 KEINE WARTEZEIT bei START von Walibi Winter | ❄️Walibi Belgium Winter 2026",
       "publishedAt": "2026-12-07T17:00:32+00:00",
-      "views": 83,
+      "views": 87,
       "isShort": false
     },
     {
@@ -30,7 +38,7 @@
       "member": "coasty",
       "title": "Voltron Nevera - Selfie Onride ⚡| ❄️ Europa-Park HalloWinter 2025",
       "publishedAt": "2026-11-30T17:00:09+00:00",
-      "views": 217,
+      "views": 238,
       "isShort": false
     },
     {
@@ -46,7 +54,7 @@
       "member": "coasty",
       "title": "Die BESTEN Achterbahnen für alle in EUROPA | Top 5 Familycoaster Ranking",
       "publishedAt": "2026-11-23T17:00:02+00:00",
-      "views": 137,
+      "views": 138,
       "isShort": false
     },
     {
@@ -110,16 +118,8 @@
       "member": "coasty",
       "title": "Stress & Störungen bei OHM-THE SIM🎢| CoasterControls 🎮",
       "publishedAt": "2026-10-19T16:00:03+00:00",
-      "views": 150,
+      "views": 156,
       "isShort": false
-    },
-    {
-      "id": "bXw0gfbhxxc",
-      "member": "coasty",
-      "title": "Rookburghs neues Hotelzimmer #freizeitpark #phantasialand #hotel #twitch #funny",
-      "publishedAt": "2026-10-19T10:00:09+00:00",
-      "views": 1104,
-      "isShort": true
     },
     {
       "id": "OqgRqpiNrmQ",
@@ -166,7 +166,7 @@
       "member": "zevkev",
       "title": "Das ist der SCHÖNSTE Freizeitpark Hollands! 🇳🇱 (Efteling Vlog)",
       "publishedAt": "2026-09-27T10:45:56+00:00",
-      "views": 703,
+      "views": 706,
       "isShort": false
     },
     {
@@ -214,7 +214,7 @@
       "member": "zevkev",
       "title": "Wie gut ist das KARLS Erlebnisdorf in Oberhausen",
       "publishedAt": "2026-07-23T17:44:42+00:00",
-      "views": 3013,
+      "views": 3014,
       "isShort": false
     },
     {
@@ -230,7 +230,7 @@
       "member": "zevkev",
       "title": "Movie Parks neue Attraktion ist eine Enttäuschung...",
       "publishedAt": "2026-05-24T11:00:18+00:00",
-      "views": 2931,
+      "views": 2932,
       "isShort": false
     },
     {
@@ -350,7 +350,7 @@
       "member": "zevkev",
       "title": "Alle Neuheiten im Movie Park Germany!🎢",
       "publishedAt": "2026-03-28T12:00:03+00:00",
-      "views": 2231,
+      "views": 2232,
       "isShort": false
     },
     {
@@ -470,7 +470,7 @@
       "member": "belloflo",
       "title": "Kennst du Voltron in Minecraft  #minecraft #gaming #freizeitpark",
       "publishedAt": "2025-09-18T17:20:47+00:00",
-      "views": 1216,
+      "views": 1217,
       "isShort": true
     },
     {
