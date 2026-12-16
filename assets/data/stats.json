@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-16T08:33:45.101Z",
+  "updatedAt": "2026-12-16T16:55:42.003Z",
   "source": "feed",
   "channels": {
     "zevkev": {
-      "recentViews": 116814,
+      "recentViews": 116815,
       "recentVideos": 15,
       "uploads30d": 0
     },
@@ -13,14 +13,14 @@
       "uploads30d": 0
     },
     "belloflo": {
-      "recentViews": 10693,
+      "recentViews": 10695,
       "recentVideos": 15,
       "uploads30d": 0
     },
     "coasty": {
-      "recentViews": 6449,
+      "recentViews": 6462,
       "recentVideos": 15,
-      "uploads30d": 10
+      "uploads30d": 9
     }
   }
 }
