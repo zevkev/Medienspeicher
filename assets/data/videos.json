@@ -1,10 +1,26 @@
 {
-  "updatedAt": "2026-12-18T13:13:15.386Z",
+  "updatedAt": "2026-12-18T18:18:34.377Z",
   "videos": [
+    {
+      "id": "Wx2YyNEbhkE",
+      "member": "coasty",
+      "title": "Deutschlands beste Familienachterbahn? #phantasialand #themepark #coaster  #vekoma #offride",
+      "publishedAt": "2026-12-18T17:00:39+00:00",
+      "views": 244,
+      "isShort": true
+    },
+    {
+      "id": "pIDoGBq2uKU",
+      "member": "coasty",
+      "title": "Community Skribble & Test eines neues Systems | Coasty LIVE",
+      "publishedAt": "2026-12-18T16:37:57+00:00",
+      "views": 0,
+      "isShort": false
+    },
     {
       "id": "-Bhxv8FH1fI",
       "member": "coasty",
-      "title": "Coastys Weihnachtsfeier - Community Games - Letzter Stream des Jahres",
+      "title": "☃️ Coastys Weihnachtsfeier ❄️Community Games 🎅 Letzter Stream des Jahres",
       "publishedAt": "2026-12-17T19:52:16+00:00",
       "views": 0,
       "isShort": false
@@ -14,7 +30,7 @@
       "member": "coasty",
       "title": "Macht uns diese Fahrt GLÜCKLICH?🎢| CoasterControls 🎮",
       "publishedAt": "2026-12-14T17:00:16+00:00",
-      "views": 304,
+      "views": 310,
       "isShort": false
     },
     {
@@ -22,7 +38,7 @@
       "member": "coasty",
       "title": "😱 KEINE WARTEZEIT bei START von Walibi Winter | ❄️Walibi Belgium Winter 2026",
       "publishedAt": "2026-12-07T17:00:32+00:00",
-      "views": 99,
+      "views": 100,
       "isShort": false
     },
     {
@@ -46,7 +62,7 @@
       "member": "coasty",
       "title": "Das Madhouse Debakel #shorts #funny #vekoma #quizshow #themepark #rollercoaster #achterbahn",
       "publishedAt": "2026-11-30T11:00:18+00:00",
-      "views": 14,
+      "views": 15,
       "isShort": true
     },
     {
@@ -106,27 +122,11 @@
       "isShort": false
     },
     {
-      "id": "KvGikEbgfgU",
-      "member": "coasty",
-      "title": "So macht man Überschläge auf nem Skyfly #shorts #plopsaland #skyfly #gerstlauer",
-      "publishedAt": "2026-10-26T11:00:30+00:00",
-      "views": 1271,
-      "isShort": true
-    },
-    {
-      "id": "0lRJfwjI5SM",
-      "member": "coasty",
-      "title": "Stress & Störungen bei OHM-THE SIM🎢| CoasterControls 🎮",
-      "publishedAt": "2026-10-19T16:00:03+00:00",
-      "views": 169,
-      "isShort": false
-    },
-    {
       "id": "OqgRqpiNrmQ",
       "member": "jamon",
       "title": "Ein Tag in der Disney Adventure World 2026 | Vlog",
       "publishedAt": "2026-10-17T11:00:29+00:00",
-      "views": 107,
+      "views": 109,
       "isShort": false
     },
     {
@@ -150,7 +150,7 @@
       "member": "jamon",
       "title": "Ich teste die NEUE MAZE im KARLS ERLEBNISDORF in OBERHAUSEN",
       "publishedAt": "2026-10-02T11:30:15+00:00",
-      "views": 269,
+      "views": 271,
       "isShort": false
     },
     {
@@ -198,7 +198,7 @@
       "member": "belloflo",
       "title": "Der älteste Freizeitpark Minecrafts!?",
       "publishedAt": "2026-08-22T10:00:04+00:00",
-      "views": 376,
+      "views": 377,
       "isShort": false
     },
     {
@@ -422,7 +422,7 @@
       "member": "jamon",
       "title": "Ich baue die MR BEAST ACHTERBAHN in PLANET COASTER 2",
       "publishedAt": "2025-11-15T13:00:27+00:00",
-      "views": 215,
+      "views": 217,
       "isShort": false
     },
     {
