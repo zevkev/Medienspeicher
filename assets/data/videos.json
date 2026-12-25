@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-25T13:46:23.571Z",
+  "updatedAt": "2026-12-25T17:19:51.668Z",
   "videos": [
+    {
+      "id": "n2BKzp99dt4",
+      "member": "coasty",
+      "title": "Erste Reihe ist beste Reihe #shorts #kondaa #walibibelgium #onride #intamin #airtime",
+      "publishedAt": "2026-12-25T17:00:33+00:00",
+      "views": 167,
+      "isShort": true
+    },
     {
       "id": "8TS2NTkjFE4",
       "member": "coasty",
@@ -14,7 +22,7 @@
       "member": "coasty",
       "title": "Deutschlands beste Familienachterbahn? #phantasialand #themepark #coaster  #vekoma #offride",
       "publishedAt": "2026-12-18T17:00:39+00:00",
-      "views": 1249,
+      "views": 1250,
       "isShort": true
     },
     {
@@ -22,7 +30,7 @@
       "member": "coasty",
       "title": "Macht uns diese Fahrt GLÜCKLICH?🎢| CoasterControls 🎮",
       "publishedAt": "2026-12-14T17:00:16+00:00",
-      "views": 369,
+      "views": 373,
       "isShort": false
     },
     {
@@ -112,14 +120,6 @@
       "publishedAt": "2026-11-02T11:00:02+00:00",
       "views": 975,
       "isShort": true
-    },
-    {
-      "id": "qVOihE9nndo",
-      "member": "coasty",
-      "title": "Mein erstes Karls Erlebnisdorf | Karls Erlebnisdorf Oberhausen 🍓 2026",
-      "publishedAt": "2026-10-26T17:00:08+00:00",
-      "views": 392,
-      "isShort": false
     },
     {
       "id": "OqgRqpiNrmQ",
@@ -246,7 +246,7 @@
       "member": "belloflo",
       "title": "Der BESTE Minecraft SERVER!?",
       "publishedAt": "2026-04-25T10:00:07+00:00",
-      "views": 130,
+      "views": 131,
       "isShort": false
     },
     {
