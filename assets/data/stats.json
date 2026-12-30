@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-29T20:20:00.015Z",
+  "updatedAt": "2026-12-30T01:28:57.687Z",
   "source": "feed",
   "channels": {
     "zevkev": {
-      "recentViews": 116911,
+      "recentViews": 116913,
       "recentVideos": 15,
       "uploads30d": 0
     },
     "jamon": {
-      "recentViews": 15320,
+      "recentViews": 15321,
       "recentVideos": 15,
       "uploads30d": 0
     },
@@ -18,9 +18,9 @@
       "uploads30d": 0
     },
     "coasty": {
-      "recentViews": 6979,
+      "recentViews": 7936,
       "recentVideos": 15,
-      "uploads30d": 10
+      "uploads30d": 9
     }
   }
 }
