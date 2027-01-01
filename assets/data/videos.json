@@ -1,12 +1,20 @@
 {
-  "updatedAt": "2026-12-31T19:50:39.747Z",
+  "updatedAt": "2027-01-01T01:32:36.443Z",
   "videos": [
+    {
+      "id": "UwD7M_uoMik",
+      "member": "jamon",
+      "title": "Das XXL RECAP 2025 / 2026",
+      "publishedAt": "2026-12-31T23:00:22+00:00",
+      "views": 0,
+      "isShort": false
+    },
     {
       "id": "G39tL-h9Vbk",
       "member": "coasty",
       "title": "Ein Jahr voller Erinnerungen 🎢 | ⏪ Best of Coasty 2026",
       "publishedAt": "2026-12-28T17:00:10+00:00",
-      "views": 92,
+      "views": 98,
       "isShort": false
     },
     {
@@ -78,7 +86,7 @@
       "member": "coasty",
       "title": "Die BESTEN Achterbahnen für alle in EUROPA | Top 5 Familycoaster Ranking",
       "publishedAt": "2026-11-23T17:00:02+00:00",
-      "views": 148,
+      "views": 149,
       "isShort": false
     },
     {
@@ -166,7 +174,7 @@
       "member": "zevkev",
       "title": "Das ist der SCHÖNSTE Freizeitpark Hollands! 🇳🇱 (Efteling Vlog)",
       "publishedAt": "2026-09-27T10:45:56+00:00",
-      "views": 745,
+      "views": 746,
       "isShort": false
     },
     {
@@ -438,7 +446,7 @@
       "member": "jamon",
       "title": "Ich FIXE Planet Coaster 2 BLUEPRINTS",
       "publishedAt": "2025-11-08T12:00:34+00:00",
-      "views": 308,
+      "views": 309,
       "isShort": false
     },
     {
@@ -448,14 +456,6 @@
       "publishedAt": "2025-10-29T13:00:00+00:00",
       "views": 278,
       "isShort": false
-    },
-    {
-      "id": "T0U9jAYg-vk",
-      "member": "jamon",
-      "title": "KONDAA ONRIDE WALIBI BELGIUM",
-      "publishedAt": "2025-10-28T11:01:05+00:00",
-      "views": 1215,
-      "isShort": true
     },
     {
       "id": "VltiUEte-ek",
